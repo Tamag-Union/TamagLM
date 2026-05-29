@@ -2,8 +2,8 @@
 
 <img src="https://i.ibb.co/fwQrFP7/06bf7656-7aa1-4c50-a4b6-a8663c9015ea.png" alt="Tamag LM's Banner" width="70%"/>
 
-![Version](https://img.shields.io/badge/version-3.0.0-blue?style=for-the-badge)
-![Platform](https://img.shields.io/badge/platform-Windows-lightgrey?style=for-the-badge&logo=windows)
+![Version](https://img.shields.io/badge/version-4.0.0-blue?style=for-the-badge)
+![Platform](https://img.shields.io/badge/platform-Windows-cyan?style=for-the-badge&logo=windows)
 ![Free](https://img.shields.io/badge/free-forever-green?style=for-the-badge)
 
 **Run powerful AI language models completely offline — no internet, no API keys, no subscriptions.**
