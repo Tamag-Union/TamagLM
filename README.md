@@ -19,7 +19,7 @@
 
 <br/>
 
-**Your data. Your machine. Your rules.**  
+**Your data. Your machine. Your rules.**
 *Verileriniz. Bilgisayarınız. Kurallarınız.*
 
 <br/>
@@ -40,15 +40,15 @@ No API keys. No monthly fees. No surveillance. Just pure, local AI power.
 
 ### ✨ What's New in v6.0.0
 
-Version 6 introduces the most requested power-user feature: side-by-side model comparison — plus a complete portable build overhaul.
+Version 6 introduces the most requested power-user feature: side-by-side model comparison — plus a complete overhaul of the portable build system.
 
 | 🆕 Feature | Description |
 |---|---|
 | ⚖️ **Compare Mode** | Run two models simultaneously in a split-screen view and compare their responses in real time |
-| 🎛️ **Per-Model Settings in Compare** | Each comparison pane has its own independent system prompt, temperature, and max tokens |
+| 🎛️ **Per-Pane Independent Settings** | Each comparison pane has its own system prompt, temperature, and max tokens — fully independent |
 | 📊 **Performance Radar Chart** | Visual radar + side-by-side metrics table showing which model wins on speed, latency, and output |
-| 📦 **True Portable Build** | Rebuilt as onedir — no more temp folder extraction, instant startup, USB-safe |
 | 🏷️ **Preset Quick-Select in Compare** | Apply system prompt presets per pane without leaving the compare view |
+| 💾 **True Portable Data Storage** | Settings and models always save next to the .exe — works correctly on USB drives and any path |
 
 ---
 
@@ -56,7 +56,7 @@ Version 6 introduces the most requested power-user feature: side-by-side model c
 
 Tamag LM's is designed to be **ready in seconds**. There is no installer, no setup wizard, no dependencies to manage.
 
-**Just double-click and run.**
+**Just double-click `TamagLM.exe` and run.**
 
 > ⚠️ **Windows SmartScreen Notice:** On first launch, Windows may display a security warning because the application is not signed with a commercial certificate. This is expected behavior for independent software. Click **"More info"** → **"Run anyway"** to proceed. The application contains no telemetry, no network calls except HuggingFace downloads you explicitly initiate, and no background processes.
 
@@ -149,7 +149,7 @@ Eight built-in presets transform the assistant's personality instantly — Defau
 | | Minimum | Recommended |
 |---|---|---|
 | **OS** | Windows 10 64-bit | Windows 10 / 11 64-bit |
-| **RAM** | 4 GB | 16 GB+ (32 GB for Compare Mode with two 7B models) |
+| **RAM** | 4 GB | 16 GB+ |
 | **Storage** | 500 MB + model size | SSD strongly recommended |
 | **CPU** | Any modern x64 | Multi-core (8+ threads) |
 | **GPU** | Not required | NVIDIA CUDA for 5–10× speed boost |
@@ -160,17 +160,16 @@ Eight built-in presets transform the assistant's personality instantly — Defau
 
 ### 💾 Portable Mode
 
-Tamag LM's is **truly portable**. The application is distributed as a folder — no extraction to temp directories, no installer, no registry entries.
+Tamag LM's ships as a **single `.exe` file**. On first launch it creates a `TamagLM_Data` folder right next to the executable and stores everything there — settings, chat histories, and downloaded models.
 
 ```
-TamagLM\
-  ├── TamagLM.exe          ← launch this
-  ├── _internal\           ← runtime, DLLs, Python — do not modify
-  └── TamagLM_Data\        ← your settings, chat history, and models live here
-        └── TamagLM_Models\
+📁 Anywhere\You\Want\
+  ├── TamagLM.exe          ← the entire application
+  └── TamagLM_Data\        ← created automatically on first run
+        └── TamagLM_Models\    ← your model files go here
 ```
 
-Copy the entire `TamagLM\` folder to a USB drive, external disk, or another Windows PC — everything comes with it. Settings and chat histories are stored relative to the executable, not in your user profile.
+To move the application, copy both `TamagLM.exe` and the `TamagLM_Data\` folder together. That's it — USB drives, external disks, and other Windows PCs all work out of the box.
 
 ---
 
@@ -190,15 +189,15 @@ API anahtarı yok. Aylık ücret yok. Gözetim yok. Sadece saf, yerel yapay zeka
 
 ### ✨ v6.0.0'daki Yenilikler
 
-Versiyon 6, en çok istenen ileri kullanıcı özelliğini getiriyor: yan yana model karşılaştırması — ve eksiksiz bir portable build yenilemesi.
+Versiyon 6, en çok istenen ileri kullanıcı özelliğini getiriyor: yan yana model karşılaştırması — ve portable yapının eksiksiz yeniden tasarımı.
 
 | 🆕 Özellik | Açıklama |
 |---|---|
 | ⚖️ **Karşılaştırma Modu** | İki modeli aynı anda bölünmüş ekranda çalıştırın ve yanıtlarını gerçek zamanlı karşılaştırın |
-| 🎛️ **Pane Başına Bağımsız Ayarlar** | Her karşılaştırma panelinin kendi sistem promptu, temperature ve max token değerleri vardır |
+| 🎛️ **Panel Başına Bağımsız Ayarlar** | Her karşılaştırma panelinin kendi sistem promptu, temperature ve max token değerleri vardır |
 | 📊 **Performans Radar Grafiği** | Hangi modelin hız, gecikme ve çıktıda kazandığını gösteren görsel radar + karşılaştırma tablosu |
-| 📦 **Gerçek Portable Build** | Onedir mimarisine geçildi — artık temp klasörüne extract yok, anında başlatma, USB güvenli |
 | 🏷️ **Hızlı Preset Seçimi** | Karşılaştırma görünümünden çıkmadan her panel için sistem promptu presetleri |
+| 💾 **Gerçek Portable Veri Depolama** | Ayarlar ve modeller her zaman .exe'nin yanına kaydedilir — USB ve her yolda doğru çalışır |
 
 ---
 
@@ -206,7 +205,7 @@ Versiyon 6, en çok istenen ileri kullanıcı özelliğini getiriyor: yan yana m
 
 Tamag LM's **saniyeler içinde hazır** olacak şekilde tasarlanmıştır. Kurulum yok, kurulum sihirbazı yok, yönetilecek bağımlılık yok.
 
-**Sadece çift tıklayıp çalıştırın.**
+**`TamagLM.exe`'ye çift tıklayıp çalıştırın.**
 
 > ⚠️ **Windows SmartScreen Bildirimi:** İlk başlatmada, uygulama ticari bir sertifikayla imzalanmadığı için Windows bir güvenlik uyarısı gösterebilir. Bu bağımsız yazılımlar için beklenen bir davranıştır. Devam etmek için **"Daha fazla bilgi"** → **"Yine de çalıştır"** seçeneğine tıklayın. Uygulama hiçbir telemetri, sizin açıkça başlattığınız HuggingFace indirmeleri dışında ağ çağrısı ve arka plan işlemi içermez.
 
@@ -299,7 +298,7 @@ Sekiz yerleşik preset asistanın kişiliğini anında dönüştürür — Varsa
 | | Minimum | Önerilen |
 |---|---|---|
 | **İşletim Sistemi** | Windows 10 64-bit | Windows 10 / 11 64-bit |
-| **RAM** | 4 GB | 16 GB+ (Karşılaştırma Modu için 32 GB önerilir) |
+| **RAM** | 4 GB | 16 GB+ |
 | **Depolama** | 500 MB + model boyutu | SSD güçlü tavsiye edilir |
 | **İşlemci** | Herhangi bir modern x64 | Çok çekirdekli (8+ thread) |
 | **GPU** | Gerekli değil | NVIDIA CUDA ile 5–10× hız artışı |
@@ -310,17 +309,16 @@ Sekiz yerleşik preset asistanın kişiliğini anında dönüştürür — Varsa
 
 ### 💾 Taşınabilir Mod
 
-Tamag LM's **gerçek anlamda taşınabilir**. Uygulama bir klasör olarak dağıtılır — temp dizinlerine extract yok, kurulum yok, kayıt defteri girişi yok.
+Tamag LM's **tek bir `.exe` dosyası** olarak dağıtılır. İlk çalıştırmada, çalıştırılabilir dosyanın hemen yanında bir `TamagLM_Data\` klasörü oluşturur ve tüm ayarları, sohbet geçmişlerini ve indirilen modelleri buraya kaydeder.
 
 ```
-TamagLM\
-  ├── TamagLM.exe              ← bunu başlatın
-  ├── _internal\               ← çalışma ortamı, DLL'ler — değiştirmeyin
-  └── TamagLM_Data\            ← ayarlarınız, sohbet geçmişiniz ve modelleriniz burada
-        └── TamagLM_Models\
+📁 İstediğiniz\Herhangi\Bir\Yer\
+  ├── TamagLM.exe          ← uygulamanın tamamı
+  └── TamagLM_Data\        ← ilk çalıştırmada otomatik oluşur
+        └── TamagLM_Models\    ← model dosyalarınız buraya gelir
 ```
 
-`TamagLM\` klasörünün tamamını USB sürücüye, harici diske veya başka bir Windows PC'ye kopyalayın — her şey beraberinde gelir. Ayarlar ve sohbet geçmişleri kullanıcı profilinizde değil, çalıştırılabilir dosyanın yanında saklanır.
+Uygulamayı taşımak için `TamagLM.exe` ve `TamagLM_Data\` klasörünü birlikte kopyalayın. Bu kadar — USB sürücüler, harici diskler ve diğer Windows bilgisayarlar kutudan çıktığı gibi çalışır.
 
 ---
 
@@ -332,7 +330,7 @@ TamagLM\
 
 *Made with ❤️ by* **Ugur Turker Kebeci** *from* **Tamag Union**
 
-*Privacy-first AI, running on your terms.*  
+*Privacy-first AI, running on your terms.*
 *Gizliliğinize saygılı yapay zeka, sizin koşullarınızda çalışır.*
 
 ---
