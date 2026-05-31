@@ -4,7 +4,7 @@
 
 <br/>
 
-![Version](https://img.shields.io/badge/version-5.0.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-6.0.0-blue?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/platform-Windows-cyan?style=for-the-badge&logo=windows)
 ![Free](https://img.shields.io/badge/free-forever-brightgreen?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/100%25-offline-orange?style=for-the-badge)
@@ -12,7 +12,7 @@
 
 <br/>
 
-# 🧠 Tamag LM's — v5.0.0
+# 🧠 Tamag LM's — v6.0.0
 
 ### *The local AI assistant that belongs entirely to you.*
 ### *Tamamen size ait yerel yapay zeka asistanı.*
@@ -38,22 +38,17 @@ No API keys. No monthly fees. No surveillance. Just pure, local AI power.
 
 ---
 
-### ✨ What's New in v5.0.0
+### ✨ What's New in v6.0.0
 
-Version 5 is the most significant release yet — a complete overhaul of the experience from the ground up.
+Version 6 introduces the most requested power-user feature: side-by-side model comparison — plus a complete portable build overhaul.
 
 | 🆕 Feature | Description |
 |---|---|
-| 🎬 **Animated Splash Screen** | Polished startup experience with smooth progress animation |
-| 🤗 **HuggingFace Hub Integration** | Browse, search, and download GGUF models directly inside the app |
-| ⬇️ **Smart Download Manager** | Pause, resume, and cancel downloads with real-time speed & ETA display |
-| 💬 **Multi-Session Chat** | Manage multiple named conversations per model — like browser tabs |
-| 🎨 **4 Premium Themes** | Dark Blue, Dark Green, Dark Purple, and Charcoal — all carefully crafted |
-| 🌍 **Full i18n Support** | Complete Turkish & English interface, switchable in settings |
-| 📊 **Advanced Statistics** | Token/s history chart, response log table, model & system info panels |
-| ♻️ **Regenerate Responses** | Not happy with an answer? Regenerate with one click |
-| 📋 **One-Click Copy** | Copy any message instantly from the chat |
-| 🔄 **Adaptive Download Chunks** | Download speed optimizes automatically based on your connection |
+| ⚖️ **Compare Mode** | Run two models simultaneously in a split-screen view and compare their responses in real time |
+| 🎛️ **Per-Model Settings in Compare** | Each comparison pane has its own independent system prompt, temperature, and max tokens |
+| 📊 **Performance Radar Chart** | Visual radar + side-by-side metrics table showing which model wins on speed, latency, and output |
+| 📦 **True Portable Build** | Rebuilt as onedir — no more temp folder extraction, instant startup, USB-safe |
+| 🏷️ **Preset Quick-Select in Compare** | Apply system prompt presets per pane without leaving the compare view |
 
 ---
 
@@ -85,7 +80,7 @@ You need a GGUF model file to chat with. You have two options:
 
 **Step 2 — Load the Model**
 
-Select your model from the left sidebar and click **▶ Load**. A progress bar will appear while the model loads into memory. This takes a few seconds depending on your hardware.
+Select your model from the left sidebar and click **▶ Load**. A progress indicator will appear while the model loads into memory. This takes a few seconds depending on your hardware.
 
 **Step 3 — Start Chatting**
 
@@ -94,6 +89,15 @@ Type your message and press **Enter** (or **Shift+Enter** for a new line). Watch
 ---
 
 ### ✨ Feature Highlights
+
+#### ⚖️ Compare Mode — Side-by-Side Model Evaluation
+Open Compare Mode from the main toolbar to run two completely independent models simultaneously. Type a prompt once and both models respond in parallel. Each pane has its own:
+- **System prompt** — give each model a different persona or instruction set
+- **Temperature** — test creative vs. deterministic behavior side by side
+- **Max tokens** — control response length independently
+- **Preset selector** — switch between built-in personas with one click
+
+A **Performance Radar** at the bottom visualizes each model's strengths across speed, latency, token output, and response count. The comparison table shows the winner for each metric at a glance.
 
 #### 🤗 HuggingFace Hub — Built Right In
 No need to open a browser. Search any model by name, browse curated popular models, view file sizes and quantization types, and download — all without leaving the app. Downloads support pause & resume, so slow connections are no problem.
@@ -145,18 +149,28 @@ Eight built-in presets transform the assistant's personality instantly — Defau
 | | Minimum | Recommended |
 |---|---|---|
 | **OS** | Windows 10 64-bit | Windows 10 / 11 64-bit |
-| **RAM** | 4 GB | 16 GB+ |
+| **RAM** | 4 GB | 16 GB+ (32 GB for Compare Mode with two 7B models) |
 | **Storage** | 500 MB + model size | SSD strongly recommended |
 | **CPU** | Any modern x64 | Multi-core (8+ threads) |
 | **GPU** | Not required | NVIDIA CUDA for 5–10× speed boost |
 
-> 💡 Most modern laptops handle 3B–7B models comfortably. For 13B+ models, 16 GB RAM or a dedicated GPU is recommended.
+> 💡 Compare Mode loads two models into memory simultaneously. For two 7B models, 24–32 GB RAM or GPU offloading is recommended.
 
 ---
 
 ### 💾 Portable Mode
 
-Tamag LM's is **fully portable**. All settings, chat histories, and downloaded models are stored in a `TamagLM_Data` folder next to the executable. Move the folder anywhere — USB drive, external disk, another PC — and everything comes with it.
+Tamag LM's is **truly portable**. The application is distributed as a folder — no extraction to temp directories, no installer, no registry entries.
+
+```
+TamagLM\
+  ├── TamagLM.exe          ← launch this
+  ├── _internal\           ← runtime, DLLs, Python — do not modify
+  └── TamagLM_Data\        ← your settings, chat history, and models live here
+        └── TamagLM_Models\
+```
+
+Copy the entire `TamagLM\` folder to a USB drive, external disk, or another Windows PC — everything comes with it. Settings and chat histories are stored relative to the executable, not in your user profile.
 
 ---
 
@@ -174,22 +188,17 @@ API anahtarı yok. Aylık ücret yok. Gözetim yok. Sadece saf, yerel yapay zeka
 
 ---
 
-### ✨ v5.0.0'daki Yenilikler
+### ✨ v6.0.0'daki Yenilikler
 
-Versiyon 5, şimdiye kadarki en kapsamlı sürüm — deneyimin baştan sona eksiksiz yeniden tasarımı.
+Versiyon 6, en çok istenen ileri kullanıcı özelliğini getiriyor: yan yana model karşılaştırması — ve eksiksiz bir portable build yenilemesi.
 
 | 🆕 Özellik | Açıklama |
 |---|---|
-| 🎬 **Animasyonlu Açılış Ekranı** | Akıcı ilerleme animasyonuyla gösterişli başlangıç deneyimi |
-| 🤗 **HuggingFace Hub Entegrasyonu** | GGUF modellerini doğrudan uygulama içinden göz atın, arayın ve indirin |
-| ⬇️ **Akıllı İndirme Yöneticisi** | Gerçek zamanlı hız ve süre göstergesiyle indirmeleri duraklatın, devam ettirin, iptal edin |
-| 💬 **Çok Oturumlu Sohbet** | Model başına birden fazla adlandırılmış konuşma yönetin — tarayıcı sekmesi gibi |
-| 🎨 **4 Premium Tema** | Koyu Mavi, Koyu Yeşil, Koyu Mor ve Antrasit — hepsi özenle tasarlandı |
-| 🌍 **Tam i18n Desteği** | Ayarlardan anında geçiş yapılabilen eksiksiz Türkçe ve İngilizce arayüz |
-| 📊 **Gelişmiş İstatistikler** | Token/s geçmiş grafiği, yanıt kayıt tablosu, model ve sistem bilgisi panelleri |
-| ♻️ **Yanıtı Yeniden Üret** | Yanıttan memnun değil misiniz? Tek tıklamayla yeniden üretin |
-| 📋 **Tek Tıkla Kopyala** | Herhangi bir mesajı sohbetten anında kopyalayın |
-| 🔄 **Uyarlanabilir İndirme Parçaları** | İndirme hızı bağlantınıza göre otomatik optimize olur |
+| ⚖️ **Karşılaştırma Modu** | İki modeli aynı anda bölünmüş ekranda çalıştırın ve yanıtlarını gerçek zamanlı karşılaştırın |
+| 🎛️ **Pane Başına Bağımsız Ayarlar** | Her karşılaştırma panelinin kendi sistem promptu, temperature ve max token değerleri vardır |
+| 📊 **Performans Radar Grafiği** | Hangi modelin hız, gecikme ve çıktıda kazandığını gösteren görsel radar + karşılaştırma tablosu |
+| 📦 **Gerçek Portable Build** | Onedir mimarisine geçildi — artık temp klasörüne extract yok, anında başlatma, USB güvenli |
+| 🏷️ **Hızlı Preset Seçimi** | Karşılaştırma görünümünden çıkmadan her panel için sistem promptu presetleri |
 
 ---
 
@@ -221,7 +230,7 @@ Sohbet etmek için bir GGUF model dosyasına ihtiyacınız var. İki seçeneğin
 
 **2. Adım — Modeli Yükleyin**
 
-Sol kenar çubuğundan modelinizi seçin ve **▶ Yükle**'ye tıklayın. Model belleğe yüklenirken bir ilerleme çubuğu görünecektir. Bu, donanımınıza bağlı olarak birkaç saniye sürer.
+Sol kenar çubuğundan modelinizi seçin ve **▶ Yükle**'ye tıklayın. Model belleğe yüklenirken bir ilerleme göstergesi görünecektir. Bu, donanımınıza bağlı olarak birkaç saniye sürer.
 
 **3. Adım — Sohbete Başlayın**
 
@@ -231,14 +240,23 @@ Mesajınızı yazın ve **Enter**'a basın (yeni satır için **Shift+Enter**). 
 
 ### ✨ Özellik Öne Çıkanları
 
+#### ⚖️ Karşılaştırma Modu — Yan Yana Model Değerlendirmesi
+Ana araç çubuğundan Karşılaştırma Modu'nu açarak iki tamamen bağımsız modeli aynı anda çalıştırın. Promptu bir kez yazın, her iki model paralel olarak yanıt versin. Her panelin kendine aittir:
+- **Sistem promptu** — her modele farklı bir persona veya talimat seti verin
+- **Temperature** — yaratıcı ve deterministik davranışı yan yana test edin
+- **Max token** — yanıt uzunluğunu bağımsız olarak kontrol edin
+- **Preset seçici** — tek tıklamayla yerleşik personalar arasında geçiş yapın
+
+Alt kısımdaki **Performans Radarı**, her modelin hız, gecikme, token çıktısı ve yanıt sayısı genelindeki güçlü yönlerini görselleştirir. Karşılaştırma tablosu her metrikte kazananı bir bakışta gösterir.
+
 #### 🤗 HuggingFace Hub — Uygulama İçine Gömülü
-Tarayıcı açmanıza gerek yok. Herhangi bir modeli isimle aratın, özenle seçilmiş popüler modellere göz atın, dosya boyutlarını ve quantizasyon türlerini görün ve indirin — uygulamadan çıkmadan. İndirmeler duraklatma ve devam ettirmeyi destekler, yani yavaş bağlantılar hiç sorun değil.
+Tarayıcı açmanıza gerek yok. Herhangi bir modeli isimle aratın, özenle seçilmiş popüler modellere göz atın, dosya boyutlarını ve quantizasyon türlerini görün ve indirin — uygulamadan çıkmadan. İndirmeler duraklatma ve devam ettirmeyi destekler.
 
 #### 💬 Çok Oturumlu Sohbet Yönetimi
 Model başına sınırsız adlandırılmış sohbet oturumu oluşturun. Yeniden adlandırın, aralarında geçiş yapın, eskileri silin. Tüm konuşma geçmişiniz otomatik olarak kaydedilir ve geri döndüğünüzde geri yüklenir.
 
 #### 📊 Canlı İstatistik Paneli
-Canlı bir saniye başına token çubuğu grafiği, zamanlama verileriyle her yanıtın tam kaydı, ayrıntılı model bilgisi ve gerçek zamanlı sistem kaynak bilgisi görmek için İstatistikler sekmesine geçin.
+Canlı bir token/s çubuğu grafiği, zamanlama verileriyle her yanıtın tam kaydı, ayrıntılı model bilgisi ve gerçek zamanlı sistem kaynak bilgisi için İstatistikler sekmesine geçin.
 
 #### 🎨 Dört Farklı Tema
 Kullanıcı arayüzünün her pikseli her tema için ayarlandı. Koyu Mavi klasik Tamag görünümü. Koyu Yeşil terminal hissi için. Koyu Mor estetik meraklıları için. Antrasit temiz, minimal bir çalışma alanı için.
@@ -281,18 +299,28 @@ Sekiz yerleşik preset asistanın kişiliğini anında dönüştürür — Varsa
 | | Minimum | Önerilen |
 |---|---|---|
 | **İşletim Sistemi** | Windows 10 64-bit | Windows 10 / 11 64-bit |
-| **RAM** | 4 GB | 16 GB+ |
+| **RAM** | 4 GB | 16 GB+ (Karşılaştırma Modu için 32 GB önerilir) |
 | **Depolama** | 500 MB + model boyutu | SSD güçlü tavsiye edilir |
 | **İşlemci** | Herhangi bir modern x64 | Çok çekirdekli (8+ thread) |
 | **GPU** | Gerekli değil | NVIDIA CUDA ile 5–10× hız artışı |
 
-> 💡 Modern dizüstü bilgisayarların çoğu 3B–7B modelleri rahatça çalıştırır. 13B+ modeller için 16 GB RAM veya özel GPU önerilir.
+> 💡 Karşılaştırma Modu iki modeli aynı anda belleğe yükler. İki 7B model için 24–32 GB RAM veya GPU offloading önerilir.
 
 ---
 
 ### 💾 Taşınabilir Mod
 
-Tamag LM's **tamamen taşınabilir**. Tüm ayarlar, sohbet geçmişleri ve indirilen modeller, yürütülebilir dosyanın yanındaki bir `TamagLM_Data` klasöründe saklanır. Klasörü istediğiniz yere taşıyın — USB sürücü, harici disk, başka bir PC — ve her şey beraberinde gelir.
+Tamag LM's **gerçek anlamda taşınabilir**. Uygulama bir klasör olarak dağıtılır — temp dizinlerine extract yok, kurulum yok, kayıt defteri girişi yok.
+
+```
+TamagLM\
+  ├── TamagLM.exe              ← bunu başlatın
+  ├── _internal\               ← çalışma ortamı, DLL'ler — değiştirmeyin
+  └── TamagLM_Data\            ← ayarlarınız, sohbet geçmişiniz ve modelleriniz burada
+        └── TamagLM_Models\
+```
+
+`TamagLM\` klasörünün tamamını USB sürücüye, harici diske veya başka bir Windows PC'ye kopyalayın — her şey beraberinde gelir. Ayarlar ve sohbet geçmişleri kullanıcı profilinizde değil, çalıştırılabilir dosyanın yanında saklanır.
 
 ---
 
